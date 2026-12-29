@@ -1,5 +1,7 @@
 # AGENTS.md — drawio-architecture-diagram-skill
 
+This file is this project's agent charter, the per-project twin of the global agents constitution; the two-layer naming is ruled 2026-12-29 (`dl-20261229T155736-2563`) and defined in `~/.agents/agents-md-detail/new-project-scaffolding.md`.
+
 This project holds the `drawio-architecture-diagram` agent skill: it authors professional architecture diagrams as draw.io XML and ships them as a committed `.drawio.svg` that renders inline in Markdown and still opens editable in draw.io. Read `PURPOSE.md` for the one-paragraph intent.
 
 ## Scope guard (project-defining constraint)
